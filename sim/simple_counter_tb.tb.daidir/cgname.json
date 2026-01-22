@@ -1,0 +1,26 @@
+{
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        4
+    ],
+    "std": [
+        "std",
+        "reYIK",
+        "module",
+        1
+    ],
+    "simple_counter_tb": [
+        "simple_counter_tb",
+        "HGFYK",
+        "module",
+        5
+    ],
+    "d_flip_flop": [
+        "d_flip_flop",
+        "zyzfg",
+        "module",
+        3
+    ]
+}
